@@ -1,30 +1,30 @@
 class Caliper < Formula
   desc "A lightweight evaluation harness for agent skills"
   homepage "https://github.com/edonadei/caliper"
-  version "0.27.3"
+  version "0.27.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/edonadei/caliper/releases/download/v0.27.3/caliper-aarch64-apple-darwin.tar.gz"
-      sha256 "e253a922eb089efcb290080f473c2b97ed3ef32c5ce5b69fe77ebb8947e3e2c9"
+      url "https://github.com/edonadei/caliper/releases/download/v0.27.4/caliper-aarch64-apple-darwin.tar.gz"
+      sha256 "3067710e723988eabc530781ea64ca67589266378e8a7e6b1308d3d531856cb3"
     end
 
     on_intel do
-      url "https://github.com/edonadei/caliper/releases/download/v0.27.3/caliper-x86_64-apple-darwin.tar.gz"
-      sha256 "f1c00557e6db17ba2236a8632a9b0c4b29d16129d4b0a35900db81bc494a501c"
+      url "https://github.com/edonadei/caliper/releases/download/v0.27.4/caliper-x86_64-apple-darwin.tar.gz"
+      sha256 "2f2ffa2c83987f48035657bd25a30256b7d98e3b35a4bc2ecfd4e95422c25151"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/edonadei/caliper/releases/download/v0.27.3/caliper-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "539f0b39199dfefd463842edf9514c9641ec525daf2d9dd9a461f873c71bfddd"
+      url "https://github.com/edonadei/caliper/releases/download/v0.27.4/caliper-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d0cdfbd1bc82df0eec813af4aa37f3e22c5201dc80bb290fe0397718c9b2ed89"
     end
 
     on_intel do
-      url "https://github.com/edonadei/caliper/releases/download/v0.27.3/caliper-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "cbcf5f49588f00eca04b53e8f8cac1e67b4c73ba959c0564a06dfefe50a156d7"
+      url "https://github.com/edonadei/caliper/releases/download/v0.27.4/caliper-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4e35b4bb64d86ad9dc47cd458990f862790fa03ce09a4c718309b3e8f041a4c1"
     end
   end
 
